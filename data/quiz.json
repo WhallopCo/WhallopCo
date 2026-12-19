@@ -1,0 +1,872 @@
+[
+ {
+  "q": "When I start a new project, I usually:",
+  "options": [
+   {
+    "text": "Jump in and adjust as I learn what works.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Map out the steps before I begin.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Set it up my own way and ask for little input.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "My ideal free weekend is:",
+  "options": [
+   {
+    "text": "Unplanned, so I can follow whatever comes up.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Scheduled, so the time gets used well.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Simple, with a couple of things I actually want to do.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "A group can't decide and the discussion is stalling. I tend to:",
+  "options": [
+   {
+    "text": "Propose the bolder option to break the tie.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Set out criteria and compare the options.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Say what I'll do and let others choose for themselves.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When I finish a piece of work, my first thought is usually:",
+  "options": [
+   {
+    "text": "What else could be tried with this.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "What could still be tightened or fixed.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Good, that's done and I can move on.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What wears on me most is:",
+  "options": [
+   {
+    "text": "Routine with nothing new in it.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Work that is sloppy or rushed.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Relying on people who may not come through.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "I get an unexpected $2,000. I'm most likely to:",
+  "options": [
+   {
+    "text": "Spend it on an experience or a long-shot opportunity.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Assign it to a goal I've already set.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Keep it as a cushion so I'm not dependent on anyone.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When I learn a new skill, I prefer to:",
+  "options": [
+   {
+    "text": "Experiment and learn from the mistakes.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Follow a structured course and drill the fundamentals.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Teach myself only what I need to get it working.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When plans fall apart at the last minute:",
+  "options": [
+   {
+    "text": "I find improvising kind of exciting.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "I switch to the backup plan I'd already made.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "I deal with my part quietly and keep going.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When someone criticizes my work:",
+  "options": [
+   {
+    "text": "I explain my reasoning and push back if I disagree.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "I check whether they're right and correct what's wrong.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "I take it in and don't make a big deal of it.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When a rule seems pointless, I usually:",
+  "options": [
+   {
+    "text": "Find a way around it.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Raise it through the proper channel, or follow it while I do.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Do the minimum it requires and ignore the rest.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "My workspace is typically:",
+  "options": [
+   {
+    "text": "Several things in motion at once.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Orderly, with a place for everything.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Practical, with only what I actually use.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "At a gathering of people I don't know, I tend to:",
+  "options": [
+   {
+    "text": "Circulate and talk to as many people as I can.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Find one person for a longer, real conversation.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Stay put and talk when someone comes over.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When a deadline is approaching, I:",
+  "options": [
+   {
+    "text": "Do my best work in a late burst of energy.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Finish early so I'm not rushed.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Pace myself so I never need to ask for help.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "My attitude toward risk is:",
+  "options": [
+   {
+    "text": "I like uncertain outcomes with a big upside.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "I take a risk only after I've analyzed it.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "I take risks I can absorb on my own.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When I need help with something, I:",
+  "options": [
+   {
+    "text": "Ask whoever can help fastest.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Want to check the result against my own standard.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Prefer to work it out myself.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What draws my curiosity most is:",
+  "options": [
+   {
+    "text": "Strange ideas and unfamiliar places.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Going deep into one subject until I master it.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Understanding how things really work.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "A friend describing me might say:",
+  "options": [
+   {
+    "text": "You never know what you'll do next.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "You're always prepared.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "You never ask anyone for anything.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Before a big purchase, I:",
+  "options": [
+   {
+    "text": "Go with my gut after a quick look.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Research it thoroughly and compare options.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Buy something durable and simple and move on.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When I'm stressed, I'm most likely to:",
+  "options": [
+   {
+    "text": "Change the scene and start something new.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Make a list and get organized.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Go quiet and handle it alone.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "In a group project, I'd rather:",
+  "options": [
+   {
+    "text": "Come up with ideas and pitch them.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Own the structure and the quality control.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Take a piece and deliver it without supervision.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "After I make a mistake, I:",
+  "options": [
+   {
+    "text": "Laugh it off and try a different approach.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Work out what went wrong so it doesn't recur.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Own it and fix it without any fuss.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "My daily routine:",
+  "options": [
+   {
+    "text": "Changes a lot, and I like that.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Is steady and deliberate.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Is simple enough that I don't think about it.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "In a disagreement with a friend, I tend to:",
+  "options": [
+   {
+    "text": "Argue it out, partly for the fun of it.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Bring facts and examples to make my case.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "State my view once and leave it there.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When I think about long-term goals, I:",
+  "options": [
+   {
+    "text": "Want to keep my options open.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Set milestones and track progress.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Aim to owe as little to others as possible.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "When I'm bored, I:",
+  "options": [
+   {
+    "text": "Look for something stimulating to do.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Organize or improve something.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Am fine with the quiet.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "I consider my work finished when:",
+  "options": [
+   {
+    "text": "It feels original or interesting.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "It's right in every detail.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "It works.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "In a competition, I'm most likely to win by:",
+  "options": [
+   {
+    "text": "Taking chances at the right moment.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Out-preparing everyone.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Outlasting everyone with steady effort.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "In a crisis at work, I'm most likely to:",
+  "options": [
+   {
+    "text": "Improvise and thrive on the pressure.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "Follow the protocol and keep it orderly.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Stay calm and do what's in front of me.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What other people tend to notice about me first:",
+  "options": [
+   {
+    "text": "My energy and spontaneity.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "My precision and reliability.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "My composure and self-sufficiency.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Choosing between a safe path and an exciting one, I pick:",
+  "options": [
+   {
+    "text": "The exciting one.",
+    "w": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "text": "The one with the best expected outcome.",
+    "w": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "text": "The one where I stay in control.",
+    "w": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ }
+]

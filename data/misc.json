@@ -1,0 +1,5 @@
+[
+  { "id": "quiz", "label": "Interactive", "title": "The Archetype Triangle", "desc": "Thirty scenarios place you among six archetypes, Pirate, Knight, Cowboy.", "href": "quiz.html", "icon": "triangle", "cta": "Take the quiz" },
+  { "id": "stocks", "label": "Tracker", "title": "Stock Draft Tracker", "desc": "Standings and summaries for the 2026 stock draft, by trader, sector and pick.", "href": "stocksummary.html", "icon": "chart", "cta": "View the draft" },
+  { "id": "random", "label": "Archive", "title": "Random Manuscript", "desc": "Open a piece from the archive chosen at random.", "action": "random", "icon": "die", "cta": "Surprise me" }
+]
