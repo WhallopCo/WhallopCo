@@ -412,3 +412,68 @@ embed, iframe, object {
         text-align: center;
     }
 }
+
+/* ---FANTASY PAGE--- */
+.fantasy { max-width: 1000px; margin: 60px auto 0; padding: 0 20px; }
+.fantasy h1 { font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--title-color); margin: 10px 0 16px; font-weight: 400; }
+.f-tabs { display: flex; gap: 14px; margin: 40px 0 10px; flex-wrap: wrap; }
+.f-tab { background: none; border: 1px solid var(--nav-border); color: var(--text-muted); padding: 10px 22px; font: 600 0.8rem 'Inter', sans-serif; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: 0.3s; }
+.f-tab:hover { border-color: var(--gold); color: var(--text-main); }
+.f-tab.active { border-color: var(--gold); background: var(--gold); color: var(--bg-color); }
+.f-tab:focus-visible, .f-select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.table-wrap { overflow-x: auto; margin-top: 20px; }
+.fantasy table { width: 100%; min-width: 640px; border-collapse: collapse; font: 0.95rem 'Inter', sans-serif; }
+.fantasy th { text-align: right; padding: 12px 10px; font-size: 0.7rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid var(--gold); white-space: nowrap; }
+.fantasy td { text-align: right; padding: 14px 10px; border-bottom: 1px solid var(--nav-border); font-variant-numeric: tabular-nums; color: var(--text-main); }
+.fantasy th:nth-child(2), .fantasy td.team { text-align: left; }
+.fantasy td.team { font-family: 'Lora', serif; font-size: 1.05rem; color: var(--title-color); }
+.mgr { display: block; font: 0.78rem 'Inter', sans-serif; color: var(--text-muted); }
+.f-label { display: block; font: 0.75rem 'Inter', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin: 30px 0 8px; }
+.f-select { background: transparent; color: var(--text-main); border: none; border-bottom: 1px solid var(--gold); font: 1.05rem 'Lora', serif; padding: 8px 4px; }
+.f-select option { background: var(--bg-color); color: var(--text-main); }
+.games { margin-top: 24px; }
+.game { display: grid; grid-template-columns: 1fr auto auto 1fr; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--nav-border); }
+.game .tm:first-child { text-align: right; }
+.game .tm { color: var(--text-muted); }
+.game .sc { font: 0.95rem 'Inter', sans-serif; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.game .win { color: var(--title-color); font-weight: 600; }
+.f-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 50px; }
+.f-h { font: 0.75rem 'Inter', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin: 0 0 12px; }
+.mini { margin: 0; padding-left: 20px; color: var(--text-muted); font-size: 0.95rem; }
+.mini li { margin-bottom: 8px; }
+.chart-card { border: 1px solid var(--nav-border); padding: 24px; margin-top: 24px; }
+.chart-title { font-size: 1.3rem; margin: 0 0 16px; }
+.chart-note { font: 0.85rem 'Inter', sans-serif; color: var(--text-muted); margin: 14px 0 0; }
+@media (max-width: 768px) {
+  .fantasy { margin-top: 40px; }
+  .fantasy h1 { font-size: 2.2rem; }
+  .f-pair { grid-template-columns: 1fr; }
+  .game { grid-template-columns: 1fr auto auto 1fr; gap: 8px; font-size: 0.85rem; }
+  .chart-card { padding: 14px; }
+}
+.flourish-frame { width: 100%; height: 560px; border: 0; display: block; }
+@media (max-width: 768px) { .flourish-frame { height: 480px; } }
+.league-desc { max-width: 640px; margin: 36px 0 10px; font-size: 1.1rem; }
+.fantasy .f-h { margin: 48px 0 14px; }
+.season-list { border-top: 1px solid var(--nav-border); }
+.season-row { display: grid; grid-template-columns: 90px 1fr auto; gap: 16px; align-items: baseline; padding: 18px 4px; border-bottom: 1px solid var(--nav-border); color: var(--text-main); text-decoration: none; transition: 0.3s; }
+.season-row:hover { background: rgba(184, 134, 11, 0.07); }
+.season-row .yr { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--title-color); }
+.season-row .ttl { color: var(--text-main); }
+.season-row .sm { font: 0.8rem 'Inter', sans-serif; color: var(--text-muted); }
+.season-title { font-size: 1.8rem; margin: 6px 0 0; }
+.f-sub { margin-top: 24px; }
+.f-sub .f-tab { padding: 8px 18px; font-size: 0.72rem; }
+.flourish-frame { width: 100%; height: 560px; border: 0; display: block; }
+@media (max-width: 768px) {
+  .season-row { grid-template-columns: 64px 1fr; }
+  .season-row .sm { grid-column: 2; }
+  .flourish-frame { height: 480px; }
+}
+.podium { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0 8px; }
+.pod { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid var(--nav-border); }
+.pod1 { border-color: var(--gold); }
+.pod-place { font: 600 0.7rem 'Inter', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+.pod-team { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--title-color); }
+.podium .chart-note { grid-column: 1 / -1; margin: 0; }
+@media (max-width: 768px) { .podium { grid-template-columns: 1fr; } }

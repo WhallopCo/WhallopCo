@@ -1,0 +1,39 @@
+[
+ {
+  "year": 2026,
+  "title": "",
+  "file": "2026.json",
+  "allTime": true,
+  "teams": 12,
+  "weeks": 14,
+  "podium": ["Up for grabs"],
+  "flourish": "https://flo.uri.sh/visualisation/31276852/embed"
+ },
+ {
+  "year": 2025,
+  "title": "Unification Year",
+  "file": "2025.json",
+  "allTime": true,
+  "teams": 12,
+  "weeks": 14,
+  "podium": ["Donovan's Team of Friends", "Lemon Partey Patriarchs", "Disciples of Jamsheed"]
+ },
+ {
+  "year": 2024,
+  "title": "Bipair Expansion",
+  "file": "2024.json",
+  "allTime": false,
+  "teams": 6,
+  "weeks": 14,
+  "podium": ["Team Lazarou(THE CABAL)", "Disciples of Jamsheed", "Lemon Partey Patriarchs"]
+ },
+ {
+  "year": 2023,
+  "title": "Pre-Bipair Expansion",
+  "file": "2023.json",
+  "allTime": false,
+  "teams": 4,
+  "weeks": 14,
+  "podium": ["Team Wilson", "Team LaMantia", "Team Sparks"]
+ }
+]

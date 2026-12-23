@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--Primary Tags-->
+  <title>The Cool People League | Whallop & Co.</title>
+  <meta name="title" content="The Cool People League | Whallop & Co.">
+  <meta name="description" content="Standings, scores, charts and all-time records for The Cool People League.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!--Open Graph Tags-->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://whallop.org/fantasy">
+  <meta property="og:title" content="The Cool People League | Whallop & Co.">
+  <meta property="og:description" content="Standings, scores, charts and all-time records for The Cool People League.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/WhallopCo/WhallopCo/refs/heads/main/images/Media-Card-Midnight.png">
+
+  <!-- X (Twitter) Tags-->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://whallop.org/fantasy">
+  <meta property="twitter:title" content="The Cool People League | Whallop & Co.">
+  <meta property="twitter:description" content="Standings, scores, charts and all-time records for The Cool People League.">
+  <meta property="twitter:image" content="https://raw.githubusercontent.com/WhallopCo/WhallopCo/refs/heads/main/images/Media-Card-Midnight.png">
+
+  <!--Page specs-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="midnight-mode">
+
+  <nav>
+    <a href="index.html" class="logo">WHALLOP & CO.</a>
+    <div class="nav-links">
+      <a href="misc.html">Back to Misc</a>
+      <button id="theme-toggle" onclick="toggleTheme()">Switch Mode</button>
+    </div>
+  </nav>
+
+  <main class="fantasy">
+    <span class="metadata">Fantasy Football</span>
+    <h1>The Cool People League</h1>
+    <div id="season-nav" class="f-tabs" role="tablist"></div>
+    <p id="f-status" class="misc-note" role="status">Loading the league...</p>
+
+    <!-- LEAGUE (landing) -->
+    <section id="view-league" hidden>
+      <!-- Edit this description however you like -->
+      <p class="league-desc">The Cool People League began in 2023 as a four-team league. It grew to six teams in 2024 and became one twelve-team league in 2025, the unification year. Pick a season to see its standings, weekly scores and charts.</p>
+
+      <h2 class="f-h">Seasons</h2>
+      <div id="season-list" class="season-list"></div>
+
+      <h2 class="f-h">All-time record</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Team</th><th>Seasons</th><th>Record</th><th>Win %</th><th>PF</th><th>PA</th><th>PF/G</th></tr></thead>
+          <tbody id="alltime-body"></tbody>
+        </table>
+      </div>
+      <p id="alltime-note" class="chart-note"></p>
+    </section>
+
+    <!-- SEASON -->
+    <section id="view-season" hidden>
+      <span id="season-meta" class="metadata"></span>
+      <h2 id="season-title" class="season-title"></h2>
+      <div class="f-tabs f-sub" role="tablist">
+        <button class="f-tab" id="sub-standings" role="tab">Standings</button>
+        <button class="f-tab" id="sub-scores" role="tab">Scores</button>
+        <button class="f-tab" id="sub-charts" role="tab">Charts</button>
+      </div>
+
+      <div id="view-standings">
+        <div id="podium" class="podium"></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Team</th><th>Record</th><th>PF</th><th>PA</th><th>PF/G</th><th title="Win rate if every team played every other team each week">All-game</th><th id="th-proj" title="Points for minus projected points">vs Proj</th></tr></thead>
+            <tbody id="standings-body"></tbody>
+          </table>
+        </div>
+        <p class="chart-note">Sorted by win rate, then points for.</p>
+      </div>
+
+      <div id="view-scores" hidden>
+        <label class="f-label" for="week-select">Week</label>
+        <select id="week-select" class="f-select"></select>
+        <div id="games" class="games"></div>
+        <div class="f-pair">
+          <div><h3 class="f-h">Closest games</h3><ol id="closest" class="mini"></ol></div>
+          <div><h3 class="f-h">Biggest blowouts</h3><ol id="blowouts" class="mini"></ol></div>
+        </div>
+      </div>
+
+      <div id="view-charts" hidden>
+        <p id="charts-status" class="misc-note" role="status"></p>
+        <div id="card-flourish" class="chart-card" hidden><h2 class="chart-title">Power rankings race</h2><div id="flourish-slot"></div><p class="chart-note">Press replay to rewatch the ranks change week by week.</p></div>
+        <div class="chart-card"><h2 class="chart-title">Points for vs. points against</h2><canvas id="c-pfpa"></canvas><p class="chart-note">Tap a dot for the team.</p></div>
+        <div id="card-proj" class="chart-card"><h2 class="chart-title">Projected vs. actual points</h2><canvas id="c-proj"></canvas><p class="chart-note">Teams above the dashed line scored more than projected over the season.</p></div>
+        <div class="chart-card"><h2 class="chart-title">All-game vs. actual win rate</h2><canvas id="c-win"></canvas><p class="chart-note">A bigger actual bar than all-game bar means a kinder schedule than the scores earned.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-left">© 2026 WHALLOP & CO.</div>
+    <div class="footer-right">
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+      <a href="misc.html">MISC</a>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/fantasy.js"></script>
+</body>
+</html>
